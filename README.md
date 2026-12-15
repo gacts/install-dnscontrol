@@ -26,7 +26,8 @@ jobs:
 ```
 
 > [!TIP]
-> Use [Dependabot](https://bit.ly/45zwLL1) to keep this action updated in your repository.
+> Use [Dependabot](https://docs.github.com/en/code-security/how-tos/secure-your-supply-chain/secure-your-dependencies/auto-update-actions)
+> to keep this action updated in your repository.
 
 ## Customizing
 
