@@ -1,10 +1,10 @@
 {
   "name": "install-dnscontrol",
   "description": "Installs DNSControl file into your actions workflow",
-  "main": "src/index.js",
   "scripts": {
-    "lint": "eslint './src/**/*.js'",
-    "build": "ncc build src/index.js -o dist --minify --no-cache"
+    "test": "node --test \"src/**/*.test.ts\"",
+    "fmt": "npx prettier --write ./*.{js,ts} ./src",
+    "build": "npx tsc && npx rolldown -c rolldown.config.ts"
   },
   "repository": {
     "type": "git",
@@ -26,16 +26,14 @@
     "@actions/cache": "^6.3.0",
     "@actions/core": "^3.0.1",
     "@actions/exec": "^3.0.0",
-    "@actions/http-client": "^4.0.1",
     "@actions/io": "^3.0.2",
     "@actions/tool-cache": "^4.0.0"
   },
   "devDependencies": {
-    "@eslint/eslintrc": "^3.3.7",
-    "@eslint/js": "^10.0.1",
-    "@vercel/ncc": "^0.45.0",
-    "eslint": "^10.15.0",
-    "globals": "^17.14.0"
+    "@types/node": "^26.6.12",
+    "prettier": "^3.10.3",
+    "rolldown": "^1.5.0",
+    "typescript": "^7.0.2"
   },
   "volta": {
     "node": "24"
